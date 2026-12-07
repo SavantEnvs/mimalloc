@@ -1,0 +1,7 @@
+MIMALLOC_SHOW_ERRORS=yes
+max_warnings=3
+reserve_os_memory=4M
+eager_commit=off
+GUARDED_SAMPLE_RATE=100
+arena_eager_commit=2
+unknown_option=7

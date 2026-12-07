@@ -1,0 +1,9 @@
+project: savantenvs/mimalloc
+target: mimalloc-options
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mimalloc-options/testsuite
+cmds:
+  - cmd: /mayhem/out/mayhem/mimalloc-options @@
+    afl: true
+    timeout: 10

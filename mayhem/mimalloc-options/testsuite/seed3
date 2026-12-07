@@ -1,0 +1,5 @@
+large_os_pages=true
+PAGE_RESET=1
+reset_delay=10
+limit_os_alloc=0
+max_segment_reclaim=1T

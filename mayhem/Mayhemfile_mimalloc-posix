@@ -1,0 +1,6 @@
+project: savantenvs/mimalloc
+target: mimalloc-posix
+cmds:
+  - cmd: /mayhem/out/mayhem/mimalloc-posix
+    libfuzzer: true
+    timeout: 10

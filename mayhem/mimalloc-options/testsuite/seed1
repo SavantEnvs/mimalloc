@@ -1,0 +1,4 @@
+verbose=1
+show_stats=1
+ARENA_RESERVE=16MiB
+purge_delay=0

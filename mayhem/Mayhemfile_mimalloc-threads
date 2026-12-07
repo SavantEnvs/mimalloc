@@ -1,0 +1,6 @@
+project: savantenvs/mimalloc
+target: mimalloc-threads
+cmds:
+  - cmd: /mayhem/out/mayhem/mimalloc-threads
+    libfuzzer: true
+    timeout: 10
